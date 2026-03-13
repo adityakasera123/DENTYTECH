@@ -1,0 +1,158 @@
+@font-face{
+    font-family: adi;
+    src: url(./Gilroy-Medium.ttf);
+    font-weight: 500;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body,html{
+    height: 100%;
+    width: 100%;  
+   
+ 
+}
+
+#main{
+    height: 100px;
+    width: 100%;
+  font-family: adi;
+}
+#nav{
+   height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between  ;
+    padding: 0px 35px;
+}
+#nav-part1{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       
+
+}
+
+#nav h3{
+    font-size: 19px;
+    border: 1.5px solid black;
+    border-radius: 50px;
+    padding: 4px 10px;
+    font-weight: 500;
+    
+}
+#nav-part1 i{
+    padding: 5px 8px;
+    font-weight: 500;
+    border: 1.5px solid black;
+    border-radius: 50px;
+    margin: 1px;
+
+}
+#nav-part2 h2{
+    font-size: 22px;
+    font-weight: 500;
+}
+#nav-part2{
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+#nav-part2 i{
+    border: 1.5px solid black;
+    border-radius: 50px;
+    background-color: orangered;
+    font-size: 16px;
+    padding: 5px 8px;
+}
+ #btn2{
+    border-radius: 50px;
+    color: white;
+    border: none;
+background-color: orangered;
+}
+#nav button{
+    border: 1.5px solid black;
+    border-radius: 50px;
+    font-size: 18px;
+
+    padding: 7px 12px;
+   font-weight: 500;
+
+}
+#aditya{
+    color: rgb(231, 226, 224);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 180px;
+   white-space: nowrap;
+  
+}
+img{
+    height: 330px;
+    width: 280px ;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 5%;
+    object-fit: cover;
+
+}
+#img1{
+    transform: translate(-50%,-50%)rotate(-30deg);
+}
+#img2{
+    transform: translate(-50%,-50%)rotate(-20deg);
+}
+#img3{
+    transform: translate(-50%,-50%)rotate(-10deg);
+}
+#aditya1{
+    position: absolute;
+   bottom: 5%;
+    left: 3%;
+    font-size: 20px;
+   font-weight: 500;
+   
+}
+#icons{
+position: absolute;
+bottom: 7%;
+left: 83%;
+}
+#icons1{
+  padding: 3px;
+  font-size: 150%;
+ 
+
+
+}
+#icons2{
+
+  padding: 4px;
+  font-size: 150%;
+
+
+}
+
+#icons3{
+position: absolute;
+top: -6px;
+  padding: 5px;
+  font-size: 170%;
+}
+#aditya2{
+    position: absolute;
+    bottom: 20px;
+    left: 79%;
+    font-size: 19px;
+    font-weight: 500;
+}
